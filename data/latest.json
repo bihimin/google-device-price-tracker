@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T01:32:16.874671+00:00",
+  "generated_at": "2026-11-24T03:46:40.770226+00:00",
   "markets": {
     "jp": {
       "market_name": "Japan",
@@ -354,49 +354,49 @@
           "variants": [
             {
               "variant": "Google Pixel 10a Obsidian 128 GB（SIM フリー）",
-              "price": 92800.0,
+              "price": 78880.0,
               "currency": "JPY",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Google Pixel 10a Fog 128 GB（SIM フリー）",
-              "price": 92800.0,
+              "price": 78880.0,
               "currency": "JPY",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Google Pixel 10a Lavender 128 GB（SIM フリー）",
-              "price": 92800.0,
+              "price": 78880.0,
               "currency": "JPY",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Google Pixel 10a Berry 128 GB（SIM フリー）",
-              "price": 92800.0,
+              "price": 78880.0,
               "currency": "JPY",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Google Pixel 10a Obsidian 256 GB（SIM フリー）",
-              "price": 107800.0,
+              "price": 93880.0,
               "currency": "JPY",
               "availability": "OutOfStock"
             },
             {
               "variant": "Google Pixel 10a Fog 256 GB（SIM フリー）",
-              "price": 107800.0,
+              "price": 93880.0,
               "currency": "JPY",
               "availability": "OutOfStock"
             },
             {
               "variant": "Google Pixel 10a Lavender 256 GB（SIM フリー）",
-              "price": 107800.0,
+              "price": 93880.0,
               "currency": "JPY",
               "availability": "OutOfStock"
             },
             {
               "variant": "Google Pixel 10a Isai Blue (日本限定モデル) 256GB",
-              "price": 107800.0,
+              "price": 93880.0,
               "currency": "JPY",
               "availability": "OutOfStock"
             }
@@ -464,109 +464,109 @@
           "variants": [
             {
               "variant": "Google Pixel 11 Pro Canyon 256 GB （SIM フリー）",
-              "price": 174800.0,
+              "price": 164800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro Fog 256 GB（SIM フリー）",
-              "price": 174800.0,
+              "price": 164800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro Obsidian (matte) 256 GB（SIM フリー）",
-              "price": 174800.0,
+              "price": 164800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro Olive 256 GB（SIM フリー）",
-              "price": 174800.0,
+              "price": 164800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro XL Canyon 256 GB（SIM フリー）",
-              "price": 207800.0,
+              "price": 187800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro XL Fog 256 GB（SIM フリー）",
-              "price": 207800.0,
+              "price": 187800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro XL Obsidian (matte) 256 GB（SIM フリー）",
-              "price": 207800.0,
+              "price": 187800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro XL Olive 256 GB（SIM フリー）",
-              "price": 207800.0,
+              "price": 187800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro Canyon 512 GB（SIM フリー）",
-              "price": 194800.0,
+              "price": 184800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro Fog 512 GB（SIM フリー）",
-              "price": 194800.0,
+              "price": 184800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro Obsidian (matte) 512 GB（SIM フリー）",
-              "price": 194800.0,
+              "price": 184800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro Olive 512 GB（SIM フリー）",
-              "price": 194800.0,
+              "price": 184800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro XL Canyon 512 GB（SIM フリー）",
-              "price": 227800.0,
+              "price": 207800.0,
               "currency": "JPY",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Pixel 11 Pro XL Fog 512GB（SIMフリー）",
-              "price": 227800.0,
+              "price": 207800.0,
               "currency": "JPY",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Google Pixel 11 Pro XL Obsidian (matte) 512 GB（SIM フリー）",
-              "price": 227800.0,
+              "price": 207800.0,
               "currency": "JPY",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Google Pixel 11 Pro XL Olive 512 GB（SIM フリー）",
-              "price": 227800.0,
+              "price": 207800.0,
               "currency": "JPY",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Google Pixel 11 Pro Obsidian (matte) 1 TB（SIM フリー）",
-              "price": 234800.0,
+              "price": 224800.0,
               "currency": "JPY",
               "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro XL Obsidian (matte) 1 TB（SIM フリー）",
-              "price": 267800.0,
+              "price": 247800.0,
               "currency": "JPY",
               "availability": "InStock"
             }
@@ -604,7 +604,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 23800.0,
+              "price": 20230.0,
               "currency": "JPY",
               "availability": "Unknown"
             }
@@ -617,7 +617,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 36800.0,
+              "price": 27000.0,
               "currency": "JPY",
               "availability": "Unknown"
             }
@@ -643,13 +643,13 @@
           "variants": [
             {
               "variant": null,
-              "price": 62800.0,
+              "price": 53800.0,
               "currency": "JPY",
               "availability": "Unknown"
             },
             {
               "variant": null,
-              "price": 62800.0,
+              "price": 53800.0,
               "currency": "JPY",
               "availability": "Unknown"
             }
@@ -2759,25 +2759,25 @@
             },
             {
               "variant": "Pixel 11 Pro XL Canyon 256GB (Unlocked)",
-              "price": 2099.0,
+              "price": 1499.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Fog 256GB (Unlocked)",
-              "price": 2099.0,
+              "price": 1499.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Obsidian (matte) 256GB (Unlocked)",
-              "price": 2099.0,
+              "price": 1499.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Olive 256 GB (unlocked)",
-              "price": 2099.0,
+              "price": 1499.0,
               "currency": "AUD",
               "availability": "InStock"
             },
@@ -2807,25 +2807,25 @@
             },
             {
               "variant": "Pixel 11 Pro XL Canyon 512GB (Unlocked)",
-              "price": 2299.0,
+              "price": 1699.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Fog 512GB (Unlocked)",
-              "price": 2299.0,
+              "price": 1699.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Obsidian (matte) 512GB (Unlocked)",
-              "price": 2299.0,
+              "price": 1699.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Olive 512GB (Unlocked)",
-              "price": 2299.0,
+              "price": 1699.0,
               "currency": "AUD",
               "availability": "InStock"
             },
@@ -2837,7 +2837,7 @@
             },
             {
               "variant": "Pixel 11 Pro XL Obsidian (matte) 1TB (Unlocked)",
-              "price": 2649.0,
+              "price": 2049.0,
               "currency": "AUD",
               "availability": "InStock"
             }
@@ -2910,7 +2910,7 @@
         {
           "slug": "pixel_watch_3",
           "type": "config",
-          "name": "Pixel Watch 5",
+          "name": "Google Pixel Watch 5",
           "variants": [
             {
               "variant": null,
@@ -3824,7 +3824,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 229.95,
+              "price": 179.95,
               "currency": "SGD",
               "availability": "Unknown"
             }
@@ -3837,7 +3837,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 148.0,
+              "price": 110.0,
               "currency": "SGD",
               "availability": "Unknown"
             }
@@ -3850,7 +3850,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 428.0,
+              "price": 360.0,
               "currency": "SGD",
               "availability": "Unknown"
             }
@@ -3863,7 +3863,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 358.0,
+              "price": 290.0,
               "currency": "SGD",
               "availability": "Unknown"
             }
@@ -4073,43 +4073,43 @@
           "variants": [
             {
               "variant": "Pixel 10a Obsidian 128 GB (unlocked)",
-              "price": 799.0,
+              "price": 839.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Fog 128 GB (unlocked)",
-              "price": 799.0,
+              "price": 839.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Lavender 128 GB (unlocked)",
-              "price": 799.0,
+              "price": 839.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Obsidian 256 GB (unlocked)",
-              "price": 939.0,
+              "price": 979.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Fog 256 GB (unlocked)",
-              "price": 939.0,
+              "price": 979.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Lavender 256 GB (unlocked)",
-              "price": 939.0,
+              "price": 979.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Berry 256 GB (unlocked)",
-              "price": 939.0,
+              "price": 979.0,
               "currency": "SGD",
               "availability": "InStock"
             }
@@ -4177,109 +4177,109 @@
           "variants": [
             {
               "variant": "Pixel 11 Pro Canyon 256GB (Unlocked)",
-              "price": 1439.0,
+              "price": 1519.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Fog 256GB (Unlocked)",
-              "price": 1439.0,
+              "price": 1519.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Obsidian (matte) 256GB (Unlocked)",
-              "price": 1439.0,
+              "price": 1519.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Olive 256GB (Unlocked)",
-              "price": 1439.0,
+              "price": 1519.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Canyon 256GB (Unlocked)",
-              "price": 1639.0,
+              "price": 1729.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Fog 256GB (Unlocked)",
-              "price": 1639.0,
+              "price": 1729.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Obsidian (matte) 256GB (Unlocked)",
-              "price": 1639.0,
+              "price": 1729.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Olive 256 GB (unlocked)",
-              "price": 1639.0,
+              "price": 1729.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Canyon 512 GB (unlocked)",
-              "price": 1599.0,
+              "price": 1689.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Fog 512GB (Unlocked)",
-              "price": 1599.0,
+              "price": 1689.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Obsidian (matte) 512GB (Unlocked)",
-              "price": 1599.0,
+              "price": 1689.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Olive 512GB (Unlocked)",
-              "price": 1599.0,
+              "price": 1689.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Canyon 512GB (Unlocked)",
-              "price": 1799.0,
+              "price": 1899.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Fog 512GB (Unlocked)",
-              "price": 1799.0,
+              "price": 1899.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Obsidian (matte) 512GB (Unlocked)",
-              "price": 1799.0,
+              "price": 1899.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Olive 512GB (Unlocked)",
-              "price": 1799.0,
+              "price": 1899.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Obsidian (matte) 1TB (Unlocked)",
-              "price": 1889.0,
+              "price": 1979.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Obsidian (matte) 1TB (Unlocked)",
-              "price": 2079.0,
+              "price": 2189.0,
               "currency": "SGD",
               "availability": "InStock"
             }
@@ -4292,25 +4292,25 @@
           "variants": [
             {
               "variant": "Pixel 11 Pro Fold Obsidian 256 GB (unlocked)",
-              "price": 2249.0,
+              "price": 2339.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Fold Olive 256 GB (unlocked)",
-              "price": 2249.0,
+              "price": 2339.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Fold Obsidian 512 GB (unlocked)",
-              "price": 2429.0,
+              "price": 2519.0,
               "currency": "SGD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Fold Obsidian 1 TB (unlocked)",
-              "price": 2749.0,
+              "price": 2839.0,
               "currency": "SGD",
               "availability": "InStock"
             }
@@ -4323,7 +4323,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 139.0,
+              "price": 169.0,
               "currency": "SGD",
               "availability": "Unknown"
             }
@@ -4336,7 +4336,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 249.0,
+              "price": 309.0,
               "currency": "SGD",
               "availability": "Unknown"
             }
@@ -4349,7 +4349,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 479.0,
+              "price": 509.0,
               "currency": "SGD",
               "availability": "Unknown"
             }
@@ -4375,8 +4375,10 @@
           "offers": [
             {
               "platform": "Amazon Singapore",
+              "matched_title": "Google Fitbit Charge 6 Activity Tracker with 6-months Premium Membership Included, 7 days battery life and Google Wallet and Google Maps",
+              "price": 189.95,
               "url": "https://www.amazon.sg/s?k=Fitbit%20Charge%C2%A06%20Tracker",
-              "method": "search_link"
+              "method": "scraped"
             },
             {
               "platform": "Shopee Singapore",
@@ -4436,7 +4438,7 @@
             {
               "platform": "Amazon Singapore",
               "matched_title": "Google Fitbit Sense 2 - Smartwatch Women/Men - Fitness Watch with Built-in GPS and Phone Function - Fitness Tracking with Stress Management, ECG and Sleep Analysis - Compatible with Android/iOS",
-              "price": 247.9,
+              "price": 219.79,
               "url": "https://www.amazon.sg/s?k=Fitbit%20Sense%C2%A02%20Smartwatch",
               "method": "scraped"
             },
@@ -4799,8 +4801,8 @@
           "offers": [
             {
               "platform": "Amazon Singapore",
-              "matched_title": "Google Pixel Buds Pro 2 - Wireless Earbuds with Active Noise Cancellation - Bluetooth Headphones - Hazel",
-              "price": 256.02,
+              "matched_title": "Google Pixel Buds Pro 2- Wireless Earbuds - Headphones with Bluetooth - Compatible with Android - Hazel",
+              "price": 305.97,
               "url": "https://www.amazon.sg/s?k=Pixel%20Buds%C2%A0Pro%C2%A02",
               "method": "scraped"
             },
@@ -4831,8 +4833,10 @@
           "offers": [
             {
               "platform": "Amazon Singapore",
+              "matched_title": "GOOGLE Pixel Watch 5 41mm WiFi Polished SILVR/Fog 2E GEN",
+              "price": 611.52,
               "url": "https://www.amazon.sg/s?k=Pixel%20Watch%205",
-              "method": "search_link"
+              "method": "scraped"
             },
             {
               "platform": "Shopee Singapore",
@@ -5166,43 +5170,43 @@
           "variants": [
             {
               "variant": "Pixel 10a 曜石黑 128 GB (無鎖版)",
-              "price": 14841.0,
+              "price": 16490.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a 迷霧灰 128 GB (無鎖版)",
-              "price": 14841.0,
+              "price": 16490.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a 薰衣草紫 128 GB (無鎖版)",
-              "price": 14841.0,
+              "price": 16490.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a 曜石黑 256 GB (無鎖版)",
-              "price": 18341.0,
+              "price": 19990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a 迷霧灰 256 GB (無鎖版)",
-              "price": 18341.0,
+              "price": 19990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a 薰衣草紫 256 GB (無鎖版)",
-              "price": 18341.0,
+              "price": 19990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a 草莓粉 256 GB (無鎖版)",
-              "price": 18341.0,
+              "price": 19990.0,
               "currency": "TWD",
               "availability": "InStock"
             }
@@ -5270,109 +5274,109 @@
           "variants": [
             {
               "variant": "Pixel 11 Pro 砂岩粉 256 GB (無鎖版)",
-              "price": 33291.0,
+              "price": 36990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro 迷霧灰 256 GB (無鎖版)",
-              "price": 33291.0,
+              "price": 36990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro 曜石黑 (霧面) 256 GB (無鎖版)",
-              "price": 33291.0,
+              "price": 36990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro 橄欖綠 256 GB (無鎖版)",
-              "price": 33291.0,
+              "price": 36990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL 砂岩粉 256 GB (無鎖版)",
-              "price": 38691.0,
+              "price": 42990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL 迷霧灰 256 GB (無鎖版)",
-              "price": 38691.0,
+              "price": 42990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL 曜石黑 (霧面) 256 GB (無鎖版)",
-              "price": 38691.0,
+              "price": 42990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL 橄欖綠 256 GB (無鎖版)",
-              "price": 38691.0,
+              "price": 42990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro 砂岩粉 512 GB (無鎖版)",
-              "price": 36891.0,
+              "price": 40990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro 迷霧灰 512 GB (無鎖版)",
-              "price": 36891.0,
+              "price": 40990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro 曜石黑 512 GB (無鎖版)",
-              "price": 36891.0,
+              "price": 40990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro 橄欖綠 512 GB (無鎖版)",
-              "price": 36891.0,
+              "price": 40990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL 砂岩粉 512 GB (無鎖版)",
-              "price": 42291.0,
+              "price": 46990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL 迷霧灰 512 GB (無鎖版)",
-              "price": 42291.0,
+              "price": 46990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL 曜石黑 (霧面) 512 GB (無鎖版)",
-              "price": 42291.0,
+              "price": 46990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL 橄欖綠 512 GB (無鎖版)",
-              "price": 42291.0,
+              "price": 46990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro 曜石黑 (霧面) 1 TB (無鎖版)",
-              "price": 44091.0,
+              "price": 48990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL 曜石黑 (霧面) 1 TB (無鎖版)",
-              "price": 49491.0,
+              "price": 54990.0,
               "currency": "TWD",
               "availability": "InStock"
             }
@@ -5385,25 +5389,25 @@
           "variants": [
             {
               "variant": "Pixel 11 Pro Fold 曜石黑 256 GB (無鎖版)",
-              "price": 54891.0,
+              "price": 60990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Fold 橄欖綠 256 GB (無鎖版)",
-              "price": 54891.0,
+              "price": 60990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Fold 曜石黑 512 GB (無鎖版)",
-              "price": 58891.0,
+              "price": 64990.0,
               "currency": "TWD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro Fold 曜石黑 1 TB (無鎖版)",
-              "price": 66891.0,
+              "price": 72990.0,
               "currency": "TWD",
               "availability": "InStock"
             }
@@ -5416,7 +5420,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 3599.0,
+              "price": 4499.0,
               "currency": "TWD",
               "availability": "Unknown"
             }
@@ -5429,7 +5433,7 @@
           "variants": [
             {
               "variant": null,
-              "price": 5468.0,
+              "price": 7490.0,
               "currency": "TWD",
               "availability": "Unknown"
             }
@@ -5455,13 +5459,13 @@
           "variants": [
             {
               "variant": null,
-              "price": 11041.0,
+              "price": 12990.0,
               "currency": "TWD",
               "availability": "Unknown"
             },
             {
               "variant": null,
-              "price": 11041.0,
+              "price": 12990.0,
               "currency": "TWD",
               "availability": "Unknown"
             }
@@ -5630,10 +5634,10 @@
           "offers": [
             {
               "platform": "PChome 24h",
-              "matched_title": "Pixel 10a (8GB/128GB)入門款AI手機",
-              "price": 13690,
-              "original_price": 13690,
-              "url": "https://24h.pchome.com.tw/prod/DYAT3P-A900K82C9",
+              "matched_title": "Pixel 10a (8GB/256GB)",
+              "price": 16990,
+              "original_price": 16990,
+              "url": "https://24h.pchome.com.tw/prod/DYAT3O-1900K1M5R",
               "method": "scraped"
             },
             {
@@ -5653,10 +5657,10 @@
           "offers": [
             {
               "platform": "PChome 24h",
-              "matched_title": "Pixel 11 12G/256G",
+              "matched_title": "Pixel 11 12G/512G",
               "price": 29990,
               "original_price": 29990,
-              "url": "https://24h.pchome.com.tw/prod/DYAT3V-1900KCIWQ",
+              "url": "https://24h.pchome.com.tw/prod/DYAT3W-1900KCIX6",
               "method": "scraped"
             },
             {
@@ -5682,13 +5686,6 @@
           "product": "Pixel 11 Pro",
           "offers": [
             {
-              "platform": "Yahoo奇摩購物中心",
-              "matched_title": "Google Pixel 11 Pro 5G (12G/256G) 6.3吋智慧型手機",
-              "price": 29911.0,
-              "url": "https://tw.buy.yahoo.com/gdsale/Google-Pixel-11-Pro-5G-12G-256G-6-3吋智慧型手機-12307333.html",
-              "method": "scraped"
-            },
-            {
               "platform": "momo購物網",
               "url": "https://www.momoshop.com.tw/search/searchShop.jsp?keyword=Pixel%2011%20Pro",
               "method": "search_link"
@@ -5705,17 +5702,17 @@
           "offers": [
             {
               "platform": "PChome 24h",
-              "matched_title": "Pixel 11 Pro Fold (16G/256G)",
-              "price": 55111,
-              "original_price": 55111,
-              "url": "https://24h.pchome.com.tw/prod/DYAT36-A900KFIY9",
+              "matched_title": "Pixel 11 Pro Fold 16G/256G 橄欖綠",
+              "price": 60990,
+              "original_price": 60990,
+              "url": "https://24h.pchome.com.tw/prod/DYAT3Y-1900KCILP",
               "method": "scraped"
             },
             {
               "platform": "Yahoo奇摩購物中心",
-              "matched_title": "Google Pixel 11 Pro Fold 16G/256G",
-              "price": 58011.0,
-              "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0399266393925",
+              "matched_title": "Google Pixel 11 Pro Fold 16G/512G",
+              "price": 62011.0,
+              "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0399266393938",
               "method": "scraped"
             },
             {
@@ -5780,10 +5777,10 @@
           "offers": [
             {
               "platform": "PChome 24h",
-              "matched_title": "Google Pixel Watch 5 41mm BT版",
-              "price": 11111,
-              "original_price": 11111,
-              "url": "https://24h.pchome.com.tw/prod/DYAT40-1900KCS4J",
+              "matched_title": "Google Pixel Watch 5 45mm BT版",
+              "price": 12911,
+              "original_price": 12911,
+              "url": "https://24h.pchome.com.tw/prod/DYAT40-1900KCS41",
               "method": "scraped"
             },
             {
@@ -5811,9 +5808,9 @@
             },
             {
               "platform": "Yahoo奇摩購物中心",
-              "matched_title": "Google pixel watch 4 41mm Bluetooth/Wi-Fi 智慧手錶",
+              "matched_title": "Google pixel watch 4 45mm Bluetooth/Wi-Fi 智慧手錶",
               "price": 12490.0,
-              "url": "https://tw.buy.yahoo.com/gdsale/Google-pixel-watch-4-41mm-Bluetooth-Wi-Fi-智慧手錶-11883188.html",
+              "url": "https://tw.buy.yahoo.com/gdsale/Google-pixel-watch-4-45mm-Bluetooth-Wi-Fi-智慧手錶-11883187.html",
               "method": "scraped"
             },
             {
