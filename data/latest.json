@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T03:46:40.770226+00:00",
+  "generated_at": "2026-12-01T08:19:16.510163+00:00",
   "markets": {
     "jp": {
       "market_name": "Japan",
@@ -356,13 +356,13 @@
               "variant": "Google Pixel 10a Obsidian 128 GB（SIM フリー）",
               "price": 78880.0,
               "currency": "JPY",
-              "availability": "OutOfStock"
+              "availability": "InStock"
             },
             {
               "variant": "Google Pixel 10a Fog 128 GB（SIM フリー）",
               "price": 78880.0,
               "currency": "JPY",
-              "availability": "OutOfStock"
+              "availability": "InStock"
             },
             {
               "variant": "Google Pixel 10a Lavender 128 GB（SIM フリー）",
@@ -538,25 +538,25 @@
               "variant": "Google Pixel 11 Pro XL Canyon 512 GB（SIM フリー）",
               "price": 207800.0,
               "currency": "JPY",
-              "availability": "OutOfStock"
+              "availability": "InStock"
             },
             {
               "variant": "Pixel 11 Pro XL Fog 512GB（SIMフリー）",
               "price": 207800.0,
               "currency": "JPY",
-              "availability": "OutOfStock"
+              "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro XL Obsidian (matte) 512 GB（SIM フリー）",
               "price": 207800.0,
               "currency": "JPY",
-              "availability": "OutOfStock"
+              "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro XL Olive 512 GB（SIM フリー）",
               "price": 207800.0,
               "currency": "JPY",
-              "availability": "OutOfStock"
+              "availability": "InStock"
             },
             {
               "variant": "Google Pixel 11 Pro Obsidian (matte) 1 TB（SIM フリー）",
@@ -1305,8 +1305,10 @@
           "offers": [
             {
               "platform": "Amazon Japan",
+              "matched_title": "Google Pixel 11 Pro Fold 256GB SIM Free obsidian Smartphone",
+              "price": 247188.0,
               "url": "https://www.amazon.co.jp/s?k=Pixel%2011%20Pro%20Fold%20%E3%82%92%E8%B3%BC%E5%85%A5",
-              "method": "search_link"
+              "method": "scraped"
             },
             {
               "platform": "Rakuten Ichiba",
@@ -1335,8 +1337,10 @@
           "offers": [
             {
               "platform": "Amazon Japan",
+              "matched_title": "Google Pixel Buds 2a Iris GA10127-JP",
+              "price": 21855.0,
               "url": "https://www.amazon.co.jp/s?k=Pixel%20Buds%202a",
-              "method": "search_link"
+              "method": "scraped"
             },
             {
               "platform": "Rakuten Ichiba",
@@ -1365,8 +1369,10 @@
           "offers": [
             {
               "platform": "Amazon Japan",
+              "matched_title": "Google Pixel Buds Pro 2 Olive",
+              "price": 36800.0,
               "url": "https://www.amazon.co.jp/s?k=Pixel%20Buds%20Pro%202",
-              "method": "search_link"
+              "method": "scraped"
             },
             {
               "platform": "Rakuten Ichiba",
@@ -1395,8 +1401,10 @@
           "offers": [
             {
               "platform": "Amazon Japan",
+              "matched_title": "シリコンホルダー Google Pixel Tag用 2個パック ブルー + グロー",
+              "price": 3311.0,
               "url": "https://www.amazon.co.jp/s?k=Pixel%20Tag",
-              "method": "search_link"
+              "method": "scraped"
             },
             {
               "platform": "Rakuten Ichiba",
@@ -1508,7 +1516,7 @@
               "variant": "Pixel 10 Indigo 256GB (Unlocked)",
               "price": 74999.0,
               "currency": "INR",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Pixel 10 Frost 256GB (Unlocked)",
@@ -1778,7 +1786,7 @@
               "variant": "Pixel 11 Pro Fold Olive 512GB (Unlocked)",
               "price": 186999.0,
               "currency": "INR",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             }
           ]
         },
@@ -2637,37 +2645,37 @@
           "variants": [
             {
               "variant": "Pixel 10a Obsidian 128 GB (unlocked)",
-              "price": 699.0,
+              "price": 949.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Fog 128 GB (unlocked)",
-              "price": 699.0,
+              "price": 949.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Lavender 128 GB (unlocked)",
-              "price": 699.0,
+              "price": 949.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Obsidian 256 GB (unlocked)",
-              "price": 849.0,
+              "price": 1099.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Lavender 256 GB (unlocked)",
-              "price": 849.0,
+              "price": 1099.0,
               "currency": "AUD",
               "availability": "InStock"
             },
             {
               "variant": "Pixel 10a Berry 256 GB (unlocked)",
-              "price": 849.0,
+              "price": 1099.0,
               "currency": "AUD",
               "availability": "InStock"
             }
@@ -2737,7 +2745,7 @@
               "variant": "Pixel 11 Pro Canyon 256GB (Unlocked)",
               "price": 1349.0,
               "currency": "AUD",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Pixel 11 Pro Fog 256GB (Unlocked)",
@@ -2809,7 +2817,7 @@
               "variant": "Pixel 11 Pro XL Canyon 512GB (Unlocked)",
               "price": 1699.0,
               "currency": "AUD",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Pixel 11 Pro XL Fog 512GB (Unlocked)",
@@ -2827,7 +2835,7 @@
               "variant": "Pixel 11 Pro XL Olive 512GB (Unlocked)",
               "price": 1699.0,
               "currency": "AUD",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Pixel 11 Pro Obsidian (matte) 1TB (Unlocked)",
@@ -2858,7 +2866,7 @@
               "variant": "Pixel 11 Pro Fold Olive 256 GB (unlocked)",
               "price": 1799.0,
               "currency": "AUD",
-              "availability": "InStock"
+              "availability": "OutOfStock"
             },
             {
               "variant": "Pixel 11 Pro Fold Obsidian 512 GB (unlocked)",
@@ -4375,10 +4383,8 @@
           "offers": [
             {
               "platform": "Amazon Singapore",
-              "matched_title": "Google Fitbit Charge 6 Activity Tracker with 6-months Premium Membership Included, 7 days battery life and Google Wallet and Google Maps",
-              "price": 189.95,
               "url": "https://www.amazon.sg/s?k=Fitbit%20Charge%C2%A06%20Tracker",
-              "method": "scraped"
+              "method": "search_link"
             },
             {
               "platform": "Shopee Singapore",
@@ -4437,10 +4443,8 @@
           "offers": [
             {
               "platform": "Amazon Singapore",
-              "matched_title": "Google Fitbit Sense 2 - Smartwatch Women/Men - Fitness Watch with Built-in GPS and Phone Function - Fitness Tracking with Stress Management, ECG and Sleep Analysis - Compatible with Android/iOS",
-              "price": 219.79,
               "url": "https://www.amazon.sg/s?k=Fitbit%20Sense%C2%A02%20Smartwatch",
-              "method": "scraped"
+              "method": "search_link"
             },
             {
               "platform": "Shopee Singapore",
@@ -4769,10 +4773,8 @@
           "offers": [
             {
               "platform": "Amazon Singapore",
-              "matched_title": "Google Pixel Buds 2a - Wireless Earbuds with Active Noise Cancellation - Lightweight, Comfortable Fit - Water Resistant - Bluetooth Compatible - Iris",
-              "price": 162.43,
               "url": "https://www.amazon.sg/s?k=Pixel%20Buds%202a",
-              "method": "scraped"
+              "method": "search_link"
             },
             {
               "platform": "Shopee Singapore",
@@ -4801,10 +4803,8 @@
           "offers": [
             {
               "platform": "Amazon Singapore",
-              "matched_title": "Google Pixel Buds Pro 2- Wireless Earbuds - Headphones with Bluetooth - Compatible with Android - Hazel",
-              "price": 305.97,
               "url": "https://www.amazon.sg/s?k=Pixel%20Buds%C2%A0Pro%C2%A02",
-              "method": "scraped"
+              "method": "search_link"
             },
             {
               "platform": "Shopee Singapore",
@@ -4833,10 +4833,8 @@
           "offers": [
             {
               "platform": "Amazon Singapore",
-              "matched_title": "GOOGLE Pixel Watch 5 41mm WiFi Polished SILVR/Fog 2E GEN",
-              "price": 611.52,
               "url": "https://www.amazon.sg/s?k=Pixel%20Watch%205",
-              "method": "scraped"
+              "method": "search_link"
             },
             {
               "platform": "Shopee Singapore",
@@ -5637,7 +5635,7 @@
               "matched_title": "Pixel 10a (8GB/256GB)",
               "price": 16990,
               "original_price": 16990,
-              "url": "https://24h.pchome.com.tw/prod/DYAT3O-1900K1M5R",
+              "url": "https://24h.pchome.com.tw/prod/DYAT3O-A900KMRYS",
               "method": "scraped"
             },
             {
@@ -5657,10 +5655,10 @@
           "offers": [
             {
               "platform": "PChome 24h",
-              "matched_title": "Pixel 11 12G/512G",
+              "matched_title": "Pixel 11 12G/256G",
               "price": 29990,
               "original_price": 29990,
-              "url": "https://24h.pchome.com.tw/prod/DYAT3W-1900KCIX6",
+              "url": "https://24h.pchome.com.tw/prod/DYAT3V-1900KCIY0",
               "method": "scraped"
             },
             {
@@ -5702,10 +5700,10 @@
           "offers": [
             {
               "platform": "PChome 24h",
-              "matched_title": "Pixel 11 Pro Fold 16G/256G 橄欖綠",
-              "price": 60990,
-              "original_price": 60990,
-              "url": "https://24h.pchome.com.tw/prod/DYAT3Y-1900KCILP",
+              "matched_title": "Pixel 11 Pro Fold 16G/512G 曜石黑",
+              "price": 57990,
+              "original_price": 57990,
+              "url": "https://24h.pchome.com.tw/prod/DYAT3T-1900KCIM0",
               "method": "scraped"
             },
             {
@@ -5778,8 +5776,8 @@
             {
               "platform": "PChome 24h",
               "matched_title": "Google Pixel Watch 5 45mm BT版",
-              "price": 12911,
-              "original_price": 12911,
+              "price": 12990,
+              "original_price": 12990,
               "url": "https://24h.pchome.com.tw/prod/DYAT40-1900KCS41",
               "method": "scraped"
             },
@@ -5808,9 +5806,9 @@
             },
             {
               "platform": "Yahoo奇摩購物中心",
-              "matched_title": "Google pixel watch 4 45mm Bluetooth/Wi-Fi 智慧手錶",
+              "matched_title": "Google pixel watch 4 41mm Bluetooth/Wi-Fi 智慧手錶",
               "price": 12490.0,
-              "url": "https://tw.buy.yahoo.com/gdsale/Google-pixel-watch-4-45mm-Bluetooth-Wi-Fi-智慧手錶-11883187.html",
+              "url": "https://tw.buy.yahoo.com/gdsale/Google-pixel-watch-4-41mm-Bluetooth-Wi-Fi-智慧手錶-11883188.html",
               "method": "scraped"
             },
             {
